@@ -1,0 +1,20 @@
+# Java für Fortgeschrittene — Kurs 1
+
+> Java-Aufbaukurs mit eigenen Lerneinheiten, KIT-Kursbeispielen, Übungen, JDBC mit SQLite und generierter JavaDoc-Dokumentation.
+
+Advanced Java learning material in German with course exercises, personal examples and generated Javadoc.
+
+Die Projektpflege ruht seit dem 21.11.2023.
+
+## Einstieg
+
+- [Projektübersicht](https://raw.githubusercontent.com/adrianweidig/Java-Fortgeschritten/master/README.md)
+- [Eigene Lerneinheiten](https://github.com/adrianweidig/Java-Fortgeschritten/tree/master/src/Eigene_Lerneinheiten)
+- [Kursbeispiele](https://github.com/adrianweidig/Java-Fortgeschritten/tree/master/src/KIT_Einheiten)
+- [Übungsunterlagen](https://github.com/adrianweidig/Java-Fortgeschritten/tree/master/Dokumente)
+- [JavaDoc-Übersicht](https://github.com/adrianweidig/Java-Fortgeschritten/blob/master/docs/overview-summary.html)
+- [JavaDoc im Browser](https://adrianweidig.github.io/Java-Fortgeschritten/)
+
+## Projekthinweise
+
+- [Lizenz](https://raw.githubusercontent.com/adrianweidig/Java-Fortgeschritten/master/LICENSE)
